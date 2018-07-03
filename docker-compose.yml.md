@@ -1,4 +1,11 @@
+[https://gist.github.com/huezo/12b8477cb773a9f7f53d0ff219579ce3](https://gist.github.com/huezo/12b8477cb773a9f7f53d0ff219579ce3)
+
+[https://gist.github.com/huezo/12b8477cb773a9f7f53d0ff219579ce3](https://gist.github.com/huezo/12b8477cb773a9f7f53d0ff219579ce3)
+
 ## docker-compose.yml
+
+
+
 
 `# Please note we are using Docker Compose version 3`
 `version: '3'`
@@ -150,3 +157,5 @@
             `- "10001:9000"`
 `networks:`
     `dc1ring:`
+
+
