@@ -1,6 +1,14 @@
 # Cluster Cassandra con 3 Nodos + portainer
 
 
+
+`docker-compose up -d`
+
+`docker-compose -f docker-compose.yml up -d`
+
+
+
+
 [https://gist.github.com/huezo/12b8477cb773a9f7f53d0ff219579ce3](https://gist.github.com/huezo/12b8477cb773a9f7f53d0ff219579ce3)
 
 [https://gist.github.com/huezo/12b8477cb773a9f7f53d0ff219579ce3](https://gist.github.com/huezo/12b8477cb773a9f7f53d0ff219579ce3)
