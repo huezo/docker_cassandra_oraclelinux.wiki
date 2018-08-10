@@ -12,6 +12,9 @@
 ```docker stack deploy --compose-file docker-compose.yml cassandra-cluster```
 
 
+#  docker-compose.yml
+
+
 
 [https://gist.github.com/huezo/12b8477cb773a9f7f53d0ff219579ce3](https://gist.github.com/huezo/12b8477cb773a9f7f53d0ff219579ce3)
 
