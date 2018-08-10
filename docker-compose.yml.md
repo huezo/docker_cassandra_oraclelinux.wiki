@@ -1,4 +1,4 @@
-# Cluster Cassandra con 3 Nodos + portainer
+##  Cluster Cassandra con 3 Nodos + portainer
 
 
 
@@ -7,7 +7,7 @@
 ```docker-compose -f docker-compose.yml up -d```
 
 
-para swarm
+##  Cluster Cassandra con 3 Nodos + portainer en SWARM 
 
 ```docker stack deploy --compose-file docker-compose.yml cassandra-cluster```
 
@@ -26,3 +26,18 @@ para swarm
 
 
 [https://gist.github.com/huezo/1131b101904fadeebf1cbd01157ff617#file-docker-compose2-yml](https://gist.github.com/huezo/1131b101904fadeebf1cbd01157ff617#file-docker-compose2-yml)
+
+
+
+##  Cluster Cassandra con 3 Nodos + portainer
+
+
+
+```docker-compose up -d```
+
+```docker-compose -f docker-compose.yml up -d```
+
+
+##  Cluster Cassandra con 3 Nodos + portainer en SWARM 
+
+```docker stack deploy --compose-file docker-compose.yml cassandra-cluster```
